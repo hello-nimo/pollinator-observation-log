@@ -1,1 +1,1 @@
-# pollinator-observation-log
+A small private garden observation page with an ethical pollinator routine and a simple local field-note form. The form is intentionally not connected to storage or a network.

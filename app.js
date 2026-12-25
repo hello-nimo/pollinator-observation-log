@@ -1,0 +1,1 @@
+// Intentionally no network or persistence; field notes remain in this browser session.
